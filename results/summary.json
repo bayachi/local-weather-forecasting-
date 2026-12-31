@@ -1,0 +1,90 @@
+{
+  "best_model": "Linear Regression",
+  "best_params": {
+    "Random Forest (tuned)": {
+      "max_depth": 13,
+      "max_features": 0.621474224376107,
+      "min_samples_leaf": 4,
+      "n_estimators": 83
+    },
+    "Gradient Boosting (tuned)": {
+      "learning_rate": 0.03,
+      "max_depth": 3,
+      "n_estimators": 200
+    }
+  },
+  "persistence_test": {
+    "MAE": 1.2019925280199253,
+    "RMSE": 1.5820364573638603,
+    "R2": 0.9384460074549696
+  },
+  "models": [
+    {
+      "Model": "Linear Regression",
+      "CV_RMSE_mean": 1.45646,
+      "CV_RMSE_std": 0.07187,
+      "Train_RMSE": 1.42605,
+      "Test_RMSE": 1.41677,
+      "Test_MAE": 1.09337,
+      "Test_R2": 0.95063,
+      "Gap_Test_minus_Train_RMSE": -0.00928,
+      "Train_R2": 0.95104
+    },
+    {
+      "Model": "Gradient Boosting (tuned)",
+      "CV_RMSE_mean": 1.45888,
+      "CV_RMSE_std": 0.08757,
+      "Train_RMSE": 1.3025,
+      "Test_RMSE": 1.41841,
+      "Test_MAE": 1.10635,
+      "Test_R2": 0.95052,
+      "Gap_Test_minus_Train_RMSE": 0.11591,
+      "Train_R2": 0.95915
+    },
+    {
+      "Model": "Random Forest (tuned)",
+      "CV_RMSE_mean": 1.48376,
+      "CV_RMSE_std": 0.08416,
+      "Train_RMSE": 0.91792,
+      "Test_RMSE": 1.41938,
+      "Test_MAE": 1.1038,
+      "Test_R2": 0.95045,
+      "Gap_Test_minus_Train_RMSE": 0.50146,
+      "Train_R2": 0.97971
+    }
+  ],
+  "diagnosis": {
+    "Linear Regression": "bon equilibre (RMSE val / train = 1.02)",
+    "Gradient Boosting (tuned)": "bon equilibre (RMSE val / train = 1.12)",
+    "Random Forest (tuned)": "sur-apprentissage probable (RMSE val / train = 1.62)"
+  },
+  "cv_rmse_per_fold": {
+    "Linear Regression": [
+      1.3555,
+      1.4183,
+      1.4312,
+      1.5344,
+      1.5428
+    ],
+    "Random Forest (tuned)": [
+      1.3739,
+      1.4607,
+      1.4336,
+      1.5334,
+      1.6173
+    ],
+    "Gradient Boosting (tuned)": [
+      1.3679,
+      1.393,
+      1.4141,
+      1.5185,
+      1.6009
+    ]
+  },
+  "test_period": [
+    "2023-10-20",
+    "2025-12-30"
+  ],
+  "n_train": 3208,
+  "n_test": 803
+}
